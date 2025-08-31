@@ -3,17 +3,21 @@ import { Text, View } from "react-native";
 import { StatusBar } from 'expo-status-bar';
 import styles from "./Style";
 import { BatLogo } from "../../components/BatLogo/BatLogo";
+import { BatButton } from "../../components/BatButton/BatButton";
 
 export default function Home() {
     return (
         <View style={styles.AppContainer}>
+
             <View style={styles.logoContainer}>
                 <BatLogo />
             </View>
 
-            <Text>Open up App.tsx to start working on your app!</Text>
-            <Text>Home Works</Text>
-            <StatusBar style="auto" />
+            <View style={styles.inputContainer}>
+                <BatButton />
+            </View>
+
+            <StatusBar style="light" />
         </View>
     );
 }
